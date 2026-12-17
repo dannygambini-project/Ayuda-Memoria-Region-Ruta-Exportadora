@@ -85,6 +85,7 @@ El archivo central es `index.html`, una **Single Page Application (SPA)** comple
 | `base rutex 03.11.2026 - Colab.xlsx` | Registro de atenciones Ruta Exportadora (corte nov. 2026). |
 | `base rutex 17.11.2026 - Colab.xlsx` | Registro de atenciones Ruta Exportadora (corte 17 nov. 2026). |
 | `base rutex 24.11.2026 - Colab.xlsx` | Registro de atenciones Ruta Exportadora (corte 24 nov. 2026). |
+| `base rutex 16.12.2026 - Colab.xlsx` | Registro de atenciones Ruta Exportadora (corte 16 dic. 2026). |
 | `.nojekyll` | Archivo para deshabilitar Jekyll en GitHub Pages. |
 | `.vercelignore` | Exclusiones para optimización de despliegue en Vercel. |
 

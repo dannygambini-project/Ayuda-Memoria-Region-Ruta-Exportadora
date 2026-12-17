@@ -57,9 +57,9 @@ def create_regional_docx(region_nombre_oficial, anio_actual, parrafo_1, parrafo_
     return doc, buf.getvalue()
 
 print("Cargando bases de datos...")
-rutex_file = 'base rutex 24.11.2026 - Colab.xlsx'
+rutex_file = 'base rutex 16.12.2026 - Colab.xlsx'
 match_fecha = re.search(r'(\d{2}\.\d{2}\.\d{4})', rutex_file)
-fecha_corte_rutex = match_fecha.group(1) if match_fecha else '24.11.2026'
+fecha_corte_rutex = match_fecha.group(1) if match_fecha else '16.12.2026'
 
 df_rutex = pd.read_excel(rutex_file)
 if 'EVENTO' in df_rutex.columns and 'APEX' in df_rutex.columns:
